@@ -1,63 +1,52 @@
 # <img src="image-modified.png" alt="avatar" width="60" height="60" style="border-radius: 50%; object-fit: cover; vertical-align: middle;"> Solomon Adzape
 
-Software engineer building beautiful, functional experiences.
-
-I work primarily with React, Next.js, TypeScript and Node.js, with additional experience across Rust, Tauri, PostgreSQL and onchain systems. I enjoy taking products from interface and interaction design through APIs, infrastructure, testing and deployment.
+Frontend & product engineer building responsive, high-trust web products across real-time markets, onchain settlement, games, and local-first tools. TypeScript, React, Next.js, Rust, Go, PostgreSQL, EVM/Solana/Soroban.
 
 ## Selected work
 
-### [Kai](https://github.com/solomonadzape95/kai)
+### [Offhrs](https://www.offhrs.fun)
 
-A local-first desktop assistant for macOS, Windows and Linux, with on-device inference, reminders, voice notes, governed tool use and optional connected services.
+Tokenized private-equity marketplace on Solana where AI agents trade after-hours basis with live Pyth price feeds, Meteora DBC, and per-slot streaming rewards.
 
-- Tauri, Rust, React, TypeScript and `llama.cpp`
-- Cross-platform installers and automated releases
-- Local conversation storage and permission-gated tools
-- [Website and downloads](https://kai.thesolenoid.space)
+### [Call BS](https://callbs.lol)
 
-### [Nebula](https://github.com/solomonadzape95/nebula)
+Real-time headline verdict game with free survival and async 1v1 staked duels on Solana, AES-256-GCM sealed round delivery, and server-authoritative scoring.
 
-An unaudited Stellar testnet DeFi vault that deposits XLM into yield strategies and issues a liquid, value-accruing nXLM token.
+### [Gauntlet — Draft2Own](https://gauntlet.thesolenoid.space)
 
-- Soroban contracts and 64 accounting/security tests
-- Event indexer and hosted PostgreSQL data
-- Responsive wallet, deposit and redemption flows
-- [Testnet interface](https://nebula.thesolenoid.space)
+Fantasy-stock battle game on Base (OP Stack) using Chainlink total-return price feeds, 0x quotes, and optional Coinbase tokenized stock ownership.
 
-### [Crypt](https://github.com/solomonadzape95/crypt)
+### [Crypt](https://github.com/solomonadzape95/crypt) · [Live](https://crypt.thesolenoid.space)
 
-A testnet prototype for collateralized API service-level agreements. Providers lock a USDC guarantee, while monitored downtime can trigger settlement to the subscriber.
+Parametric SLA escrow on Stellar/Soroban locking USDC guarantees with automated downtime settlement.
 
-- Soroban escrow contract and testnet deployment
-- Multi-wallet authentication
-- Monitoring and transaction-feedback interfaces
-- [Live prototype](https://crypt.thesolenoid.space)
+### [Word War Z](https://wwz.thesolenoid.space) · [Android Releases](https://github.com/solomonadzape95/word-war-z-releases)
 
-### [Gauntlet](https://github.com/solomonadzape95/gauntlet-tether)
+Two-player word-territory game for web and Android with real-time Convex multiplayer, 24 campaign levels, daily seeded boards, and native Kotlin SoundPool audio.
 
-A football survival pool with self-custodial USDt wallets, weighted settlement and optional on-device AI advice.
+### [Workbench](https://github.com/solomonadzape95/workbench) · [Website](https://workbench.thesolenoid.space)
 
-- Next.js, TypeScript, Tether WDK and QVAC
-- Playable simulation mode
-- Verifiable Sepolia test transactions
-- [Live prototype](https://gauntlet.thesolenoid.space)
+Keyboard-driven Go terminal workbench for batch local file pipelines with TUI, CLI, HTTP API, MCP server, and Homebrew releases.
+
+### [Kai](https://github.com/solomonadzape95/kai) · [Downloads](https://kai.thesolenoid.space)
+
+Local-first desktop assistant (Tauri, Rust, React, `llama.cpp`) with on-device inference, governed tool approvals, and cross-platform installers.
+
+### [Tiles](https://github.com/solomonadzape95/tiles) · [Live](https://tiles-bice-zeta.vercel.app)
+
+Printable, Ed25519-signed QR microfiche PWA with Base45/CRC16 framing and offline reading.
+
+### [Decode](https://github.com/solomonadzape95/decode) · [Live](https://deadair-30303.web.app)
+
+Hybrid-AI group-chat murder mystery combining on-device interviews with cloud voice notes and verdict grading.
 
 ## How I work
 
-I use AI extensively for learning, planning and implementation, while retaining responsibility for requirements, architecture, code review and verification. I prefer small reviewed changes, explicit constraints, automated tests and clear documentation of product limitations.
-
-## Current interests
-
-- Local-first and privacy-conscious AI
-- Governed agent and tool workflows
-- Complex frontend interfaces
-- Financial and developer infrastructure
-- Desktop and cross-platform products
+I take products end-to-end: interface and interaction design, APIs, infrastructure, testing, and deployment. I prefer small reviewed changes, explicit constraints, automated tests, and honest documentation of limitations.
 
 ## Elsewhere
 
-- [Portfolio](https://thesolenoid.space)
+- [Portfolio](https://www.thesolenoid.space)
+- [X](https://x.com/0xsolenoid)
 - [LinkedIn](https://www.linkedin.com/in/solomonadzape/)
-- Email: add your preferred public address here
-
-I am currently completing a B.Sc. in Computer Science at the University of Nigeria, Nsukka.
+- Email: [adzapesolomon@gmail.com](mailto:adzapesolomon@gmail.com)
