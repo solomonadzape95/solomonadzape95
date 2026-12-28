@@ -32,10 +32,6 @@ Keyboard-driven Go terminal workbench for batch local file pipelines with TUI, C
 
 Local-first desktop assistant (Tauri, Rust, React, `llama.cpp`) with on-device inference, governed tool approvals, and cross-platform installers.
 
-### [Tiles](https://github.com/solomonadzape95/tiles) · [Live](https://tiles-bice-zeta.vercel.app)
-
-Printable, Ed25519-signed QR microfiche PWA with Base45/CRC16 framing and offline reading.
-
 ### [Decode](https://github.com/solomonadzape95/decode) · [Live](https://deadair-30303.web.app)
 
 Hybrid-AI group-chat murder mystery combining on-device interviews with cloud voice notes and verdict grading.
