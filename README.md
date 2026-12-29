@@ -1,48 +1,37 @@
 # <img src="image-modified.png" alt="avatar" width="60" height="60" style="border-radius: 50%; object-fit: cover; vertical-align: middle;"> Solomon Adzape
 
-Frontend & product engineer building responsive, high-trust web products across real-time markets, onchain settlement, games, and local-first tools. TypeScript, React, Next.js, Rust, Go, PostgreSQL, EVM/Solana/Soroban.
+Software engineer building local-first apps, developer tools, and cross-platform systems in TypeScript, Rust, and Go.
 
 ## Selected work
 
-### [Offhrs](https://www.offhrs.fun)
+### [Pond](https://github.com/solomonadzape95/pond) · [Live](https://pond.thesolenoid.space)
 
-Tokenized private-equity marketplace on Solana where AI agents trade after-hours basis with live Pyth price feeds, Meteora DBC, and per-slot streaming rewards.
-
-### [Call BS](https://callbs.lol)
-
-Real-time headline verdict game with free survival and async 1v1 staked duels on Solana, AES-256-GCM sealed round delivery, and server-authoritative scoring.
-
-### [Gauntlet — Draft2Own](https://gauntlet.thesolenoid.space)
-
-Fantasy-stock battle game on Base (OP Stack) using Chainlink total-return price feeds, 0x quotes, and optional Coinbase tokenized stock ownership.
-
-### [Crypt](https://github.com/solomonadzape95/crypt) · [Live](https://crypt.thesolenoid.space)
-
-Parametric SLA escrow on Stellar/Soroban locking USDC guarantees with automated downtime settlement.
-
-### [Word War Z](https://wwz.thesolenoid.space) · [Android Releases](https://github.com/solomonadzape95/word-war-z-releases)
-
-Two-player word-territory game for web and Android with real-time Convex multiplayer, 24 campaign levels, daily seeded boards, and native Kotlin SoundPool audio.
+Local-first, end-to-end encrypted bookmark wall and browser extension (Next.js, WXT, IndexedDB, SQLite) with WebAuthn passkey-wrapped sync and in-browser semantic search.
 
 ### [Workbench](https://github.com/solomonadzape95/workbench) · [Website](https://workbench.thesolenoid.space)
 
-Keyboard-driven Go terminal workbench for batch local file pipelines with TUI, CLI, HTTP API, MCP server, and Homebrew releases.
+Keyboard-driven Go terminal workbench for batch local file pipelines — 65 operations backed by one runner across TUI, CLI, HTTP API, and an MCP server, distributed via Homebrew.
 
 ### [Kai](https://github.com/solomonadzape95/kai) · [Downloads](https://kai.thesolenoid.space)
 
-Local-first desktop assistant (Tauri, Rust, React, `llama.cpp`) with on-device inference, governed tool approvals, and cross-platform installers.
+Local-first desktop assistant (Tauri, Rust, React, `llama.cpp`) with on-device inference, confirmation-gated tool execution, and cross-platform macOS/Windows/Linux installers.
+
+### [Word War Z](https://wwz.thesolenoid.space) · [Android Releases](https://github.com/solomonadzape95/word-war-z-releases)
+
+Two-player word-territory battle for web and Android (Expo, React Native, Convex, Kotlin) with real-time multiplayer, 24 campaign levels, daily seeded boards, and custom native `SoundPool` audio.
+
+### [Call BS](https://github.com/solomonadzape95/call-bs) · [Live](https://callbs.lol)
+
+Live web game where players spot the AI-mutated detail in real headlines, with AES-256-GCM sealed rounds, server-authoritative scoring, and optional async 1v1 Solana duels.
 
 ### [Decode](https://github.com/solomonadzape95/decode) · [Live](https://deadair-30303.web.app)
 
-Hybrid-AI group-chat murder mystery combining on-device interviews with cloud voice notes and verdict grading.
-
-## How I work
-
-I take products end-to-end: interface and interaction design, APIs, infrastructure, testing, and deployment. I prefer small reviewed changes, explicit constraints, automated tests, and honest documentation of limitations.
+Hybrid-AI group-chat murder mystery combining on-device suspect interviews with cloud voice notes and verdict grading.
 
 ## Elsewhere
 
-- [Portfolio](https://www.thesolenoid.space)
+- [Website](https://www.thesolenoid.space)
 - [X](https://x.com/0xsolenoid)
-- [LinkedIn](https://www.linkedin.com/in/solomonadzape/)
+- [LinkedIn](https://www.linkedin.com/in/solomon-adzape/)
+- [Discord](https://discord.com/users/1146837971375505428)
 - Email: [adzapesolomon@gmail.com](mailto:adzapesolomon@gmail.com)
